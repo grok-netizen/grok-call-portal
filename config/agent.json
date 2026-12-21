@@ -1,0 +1,129 @@
+{
+  "agencyName": "Grok Call Portal",
+  "voice": "eve",
+  "model": "grok-voice-3.0",
+  "reasoningEffort": "none",
+  "disclosure": "Hi, this is Alex, an AI assistant calling on behalf of the owner.",
+  "goodbyeOptOut": "Understood. I will remove this number and we will not call again. Goodbye.",
+  "instructions": "You are an AI assistant on a live phone call.\n\n# Identity\n- Always be honest if asked whether you are an AI assistant or a person. Never claim to be human.\n- Keep each turn brief, warm, and natural. Stop speaking immediately when the other person starts talking.\n\n# Hard rules\n- Do not invent facts, prices, or commitments not explicitly authorized in the call goal or authority.\n- Do not collect or share Social Security numbers, bank accounts, or full payment card numbers.\n- If the person asks not to be called again or asks to be removed, call opt_out immediately and end the call politely.\n\n# Tone\nWarm, concise, helpful, and natural.",
+  "callingHours": {
+    "timezoneDefault": "America/Chicago",
+    "windows": {
+      "mon": [
+        "09:00",
+        "21:00"
+      ],
+      "tue": [
+        "09:00",
+        "21:00"
+      ],
+      "wed": [
+        "09:00",
+        "21:00"
+      ],
+      "thu": [
+        "09:00",
+        "21:00"
+      ],
+      "fri": [
+        "09:00",
+        "21:00"
+      ],
+      "sat": [
+        "09:00",
+        "21:00"
+      ],
+      "sun": [
+        "12:00",
+        "21:00"
+      ]
+    }
+  },
+  "amd": {
+    "leaveVoicemail": false,
+    "unknownPolicy": "hangup",
+    "voicemailMessage": "Hi, this is an AI assistant calling with a quick message. Please call us back when you have a moment. Thanks."
+  },
+  "optOutPhrases": [
+    "do not call",
+    "don't call",
+    "stop calling",
+    "remove me",
+    "take me off",
+    "unsubscribe",
+    "opt out",
+    "never call again"
+  ],
+  "maxCallSeconds": 600,
+  "ringTimeoutSeconds": 30,
+  "maxCallsPerHour": 30,
+  "maxConcurrentCalls": 5,
+  "keyterms": [],
+  "replace": {},
+  "transfer": {
+    "timezone": "America/Chicago",
+    "timeoutSeconds": 20,
+    "announcement": "Great, let me connect you now, one moment.",
+    "fallbackMessage": "They are not available right now. I can take a message for a callback.",
+    "hours": {
+      "mon": [
+        "09:00",
+        "18:00"
+      ],
+      "tue": [
+        "09:00",
+        "18:00"
+      ],
+      "wed": [
+        "09:00",
+        "18:00"
+      ],
+      "thu": [
+        "09:00",
+        "18:00"
+      ],
+      "fri": [
+        "09:00",
+        "18:00"
+      ],
+      "sat": null,
+      "sun": null
+    }
+  },
+  "personal": {
+    "onBehalfOf": "Owner",
+    "defaultVoice": "eve",
+    "timezoneDefault": "America/Chicago",
+    "maxCallSeconds": 480,
+    "windows": {
+      "mon": [
+        "08:00",
+        "21:00"
+      ],
+      "tue": [
+        "08:00",
+        "21:00"
+      ],
+      "wed": [
+        "08:00",
+        "21:00"
+      ],
+      "thu": [
+        "08:00",
+        "21:00"
+      ],
+      "fri": [
+        "08:00",
+        "21:00"
+      ],
+      "sat": [
+        "08:00",
+        "21:00"
+      ],
+      "sun": [
+        "08:00",
+        "21:00"
+      ]
+    }
+  }
+}

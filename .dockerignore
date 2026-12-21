@@ -1,0 +1,12 @@
+node_modules
+dist
+data
+.git
+.env
+.env.*
+!.env.example
+agent-tools
+*.log
+*.md
+!README.md
+test
